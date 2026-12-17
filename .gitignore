@@ -23,5 +23,11 @@
 hs_err_pid*
 replay_pid*
 
+# Environment variables
+.env
+.env.*
+!.env.example
 
-backend/.env
+# IntelliJ IDEA
+.idea/
+*.iml
