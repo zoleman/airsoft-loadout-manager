@@ -97,3 +97,6 @@ Documentation synchronization reminders following accepted decisions and impleme
 
 Unless otherwise stated, Markdown is expected
 
+## Branch development strategy
+
+Feature-branch development
